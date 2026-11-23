@@ -63,7 +63,7 @@ Open to remote full-time and contract roles.
 ![MikroTik](https://img.shields.io/badge/MikroTik-1b1530?style=flat-square&logo=mikrotik&logoColor=A2C9EA)
 ![Proxmox](https://img.shields.io/badge/Proxmox-1b1530?style=flat-square&logo=proxmox&logoColor=E57000)
 
-**DevOps & Observability**<br>
+**DevSecOps & Observability**<br>
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1b1530?style=flat-square&logo=githubactions&logoColor=2088FF)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-1b1530?style=flat-square)
 ![Prometheus](https://img.shields.io/badge/Prometheus-1b1530?style=flat-square&logo=prometheus&logoColor=E6522C)
