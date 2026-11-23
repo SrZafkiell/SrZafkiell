@@ -4,11 +4,11 @@
 
 # Hi, I'm Alejandro
 
-**Software Engineer | Backend, Cloud Infrastructure & DevOps.** Based in Cali, Colombia (UTC-5), working remotely.
+**Software Engineer | Backend, Cloud Infrastructure & DevSecOps.** Based in Cali, Colombia (UTC-5), working remotely.
 
 **I speak Spanish (native) and English (C1).** This profile is in English; for the Spanish version, see my [LinkedIn](https://www.linkedin.com/in/srzafkiell/?locale=es-ES).
 
-I design and run the infrastructure behind production platforms, from architecture and API contracts down to networking: AWS, Amazon EKS, Azure, and on-prem Windows and Linux. 7+ years across backend, cloud architecture and DevOps, working end to end in Python, FastAPI, Django, PostgreSQL, SQL Server, Redis and Docker, from API design through CI/CD, monitoring and disaster recovery. I have led cross-functional engineering teams since my freelance years, and build in Java (Spring Boot) as well as Python.
+I design and run the infrastructure behind production platforms, from architecture and API contracts down to networking: AWS, Amazon EKS, Azure, and on-prem Windows and Linux. 7+ years across backend, cloud architecture and DevSecOps, working end to end in Python, FastAPI, Django, PostgreSQL, SQL Server, Redis and Docker, from API design through CI/CD, monitoring and disaster recovery. I have led cross-functional engineering teams since my freelance years, and build in Java (Spring Boot) as well as Python.
 
 **Portfolio:** [srzafkiell.dev](https://srzafkiell.dev) | **LinkedIn:** [in/srzafkiell](https://www.linkedin.com/in/srzafkiell/) | **Email:** [contact@srzafkiell.dev](mailto:contact@srzafkiell.dev)
 
