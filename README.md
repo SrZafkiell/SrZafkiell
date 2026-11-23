@@ -1,4 +1,4 @@
-<a href="https://srzafkiell.dev"><img src="assets/srzafkiell-dev-preview.png" alt="Preview of srzafkiell.dev: Daniel Alejandro Ceron Rayo, Software Engineer for Backend, Cloud Infrastructure and DevOps" width="100%"></a>
+<a href="https://srzafkiell.dev"><img src="assets/srzafkiell-dev-preview.png" alt="Preview of srzafkiell.dev: Daniel Alejandro Ceron Rayo, Software Engineer for Backend, Cloud Infrastructure and DevSecOps" width="100%"></a>
 
 <p align="center"><sub>A preview of my portfolio, <a href="https://srzafkiell.dev">srzafkiell.dev</a>. Click the image to open it.</sub></p>
 
