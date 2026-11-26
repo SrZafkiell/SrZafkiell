@@ -113,6 +113,7 @@ Open to remote full-time and contract roles.
 
 - **[scoutsuite-runner](https://github.com/SrZafkiell/scoutsuite-runner)**: reusable Docker runner for NCC Group ScoutSuite AWS security audits, with isolated read-only credentials and CSV, Markdown, JSON and HTML reports.
 - **[identity-lab](https://github.com/SrZafkiell/identity-lab)**: building in public: a self-hosted identity and access platform planned as 14 modules, with 216 issues on a [public board](https://github.com/users/SrZafkiell/projects/1).
+- **[work-hub](https://github.com/SrZafkiell/work-hub)**: building in public: a self-hosted hub for my work and personal projects (tasks, meetings, notes and calendars in separate workspaces; FastAPI, PostgreSQL, React, passkey sign-in), planned across four repositories with 176 steps on a [public board](https://github.com/users/SrZafkiell/projects/2).
 - **[srzafkiell.dev](https://srzafkiell.dev)**: my terminal-themed portfolio (React + Vite) with case studies and animated walkthrough videos, built and deployed to my own VPS with GitHub Actions.
 
 Most of my professional work lives in private company repositories, so little of it shows in the public activity here. My [portfolio](https://srzafkiell.dev) and [LinkedIn](https://www.linkedin.com/in/srzafkiell/) have the full picture.
